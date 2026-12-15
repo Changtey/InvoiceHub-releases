@@ -1,8 +1,8 @@
 {
-  "schemaVersion": 1,
-  "version": "1.1.23",
-  "versionCode": 28,
-  "downloadUrl": "https://github.com/Changtey/InvoiceHub-releases/releases/download/v1.1.23/InvoiceHub-Android-1.1.23.apk",
-  "sha256": "cca636ae236575d71715767c49b13d30c3c4b012760bd9d241015fdea70d642c",
-  "size": 72395015
+    "schemaVersion":  1,
+    "version":  "1.1.24",
+    "versionCode":  29,
+    "downloadUrl":  "https://github.com/Changtey/InvoiceHub-releases/releases/download/v1.1.24/InvoiceHub-Android-1.1.24.apk",
+    "sha256":  "dc52ba21225e2891e7c29798178d0ae2fffcf07760c2c9601a459fb8aff58116",
+    "size":  72427783
 }
