@@ -6,17 +6,17 @@ InvoiceHub is an offline-first GST billing and business app for Indian small bus
 
 | Platform | Version | Download |
 | --- | --- | --- |
-| Windows 10/11, 64-bit | 1.1.23 | [Windows installer](https://github.com/Changtey/InvoiceHub-releases/releases/download/v1.1.23/InvoiceHub-Setup-1.1.23.exe) |
+| Windows 10/11, 64-bit | 1.1.24 | [Windows installer](https://github.com/Changtey/InvoiceHub-releases/releases/download/v1.1.24/InvoiceHub-Setup-1.1.24.exe) |
 | Debian/Ubuntu Linux, 64-bit | 1.1.20 | [Linux installer](https://github.com/Changtey/InvoiceHub-releases/releases/download/v1.1.20/InvoiceHub-1.1.20-linux.deb) |
-| Android 7 or newer | 1.1.23 (build 28) | [Android APK](https://github.com/Changtey/InvoiceHub-releases/releases/download/v1.1.23/InvoiceHub-Android-1.1.23.apk) |
+| Android 7 or newer | 1.1.24 (build 29) | [Android APK](https://github.com/Changtey/InvoiceHub-releases/releases/download/v1.1.24/InvoiceHub-Android-1.1.24.apk) |
 
-See the [InvoiceHub 1.1.23 release](https://github.com/Changtey/InvoiceHub-releases/releases/tag/v1.1.23) for release notes, checksums, and update files.
+See the [InvoiceHub 1.1.24 release](https://github.com/Changtey/InvoiceHub-releases/releases/tag/v1.1.24) for release notes, checksums, and update files.
 
 ## Install or update
 
-- **Windows:** open `InvoiceHub-Setup-1.1.23.exe` and follow the installer. The installer is currently unsigned, so Windows may show a security warning. Confirm that it came from this official repository.
+- **Windows:** open `InvoiceHub-Setup-1.1.24.exe` and follow the installer. The installer is currently unsigned, so Windows may show a security warning. Confirm that it came from this official repository.
 - **Linux:** open `InvoiceHub-1.1.20-linux.deb` with Software Install, or run `sudo apt install ./InvoiceHub-1.1.20-linux.deb`. Linux may require administrator approval.
-- **Android:** open `InvoiceHub-Android-1.1.23.apk`. Android may ask you to allow installation from your browser or file manager and approve the installation.
+- **Android:** open `InvoiceHub-Android-1.1.24.apk`. Android may ask you to allow installation from your browser or file manager and approve the installation.
 
 Install over the existing app to retain saved business data. Do not uninstall the existing app as part of updating.
 
@@ -27,19 +27,27 @@ InvoiceHub checks for new stable releases when it starts. From 1.1.14 onward:
 
 Every update is verified before installation. Interrupted downloads and failed installations leave the current working version in place.
 
-## What's new in 1.1.23
+## What's new in 1.1.24
 
-- **Choose a company type.** New companies ask for **Standard** or **Hotel**. Existing companies stay Standard, and ordinary invoicing works the same.
-- **Hotel checkout register, prepared but not switched on.** The apps include a register for final hotel invoices and recorded payments. It needs a separate trusted billing service and the workspace owner's Google sign-in. No billing service address is included in these downloads, so the register says it is not configured. Hotel estimates and device drafts keep working.
-- **Safer company details.** Company GSTINs are normalized before hotel billing requests, so spacing differences cannot cause a paid request to fail its confirmation.
-- Android, Windows and Linux move to 1.1.23. Android is build 28.
+- **Hotel bills match the printed sample.** Hotel invoices and PDFs now use the sample homestay layout: guest and stay grid, dated charge rows with rate, GST % and amount, a clear total with amount in words, paid, balance and payment status, a bank and UPI box, signature line and page numbers.
+- **Amount is pre-tax, total includes tax.** The Amount column shows the taxable value and the Total column includes GST, so the rows add up exactly like the sample.
+- **Optional guest details.** Address, mobile, PAX, room number, room type, check-in and check-out times are optional. Empty values are left off the bill, and old drafts and old invoices still open.
+- **Company contact and payment details on the bill.** The billing service copies the company phone, email, bank and UPI details onto the invoice when it is issued, so a printed bill shows the details that were current at that time.
+- **Long bills stay readable.** Page breaks keep totals and payment blocks on one page, long contact lines wrap, and addresses with line breaks print correctly.
+- Windows and Android move to 1.1.24. Android is build 29.
 
 ### Important limits
 
+- The hotel checkout register still needs a configured trusted billing service and the workspace owner's Google sign-in. No billing service address is included in these downloads.
 - Hotel stay estimates are **not** final invoices or payment receipts. They stay on the device and do not sync between devices.
-- Hotel checkout is a separate online register. It is not saved as a normal sale, does not change stock, and cannot be used from a shared workspace key alone.
 - PDF fields currently require basic English characters.
 - The Windows installer is unsigned, so Windows may show a warning. Verify downloads with `checksums.json`.
+
+## What's new in 1.1.23
+
+- **Choose a company type.** New companies ask for **Standard** or **Hotel**. Existing companies stay Standard, and ordinary invoicing works the same.
+- **Hotel checkout register, prepared but not switched on.** The register for final hotel invoices and recorded payments needs a separate trusted billing service and the workspace owner's Google sign-in.
+- **Safer company details.** Company GSTINs are normalized before hotel billing requests, so spacing differences cannot cause a paid request to fail its confirmation.
 
 ## What's new in 1.1.22
 
